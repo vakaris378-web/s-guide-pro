@@ -16,6 +16,14 @@ const shopify = shopifyApp({
   authPathPrefix: "/auth",
   sessionStorage: new PrismaSessionStorage(prisma),
   distribution: AppDistribution.AppStore,
+  billing: {
+  monthly: {
+    amount: 9.99,
+    currencyCode: 'EUR',
+    interval: 'EVERY_30_DAYS',
+    trialDays: 7,
+  },
+},
   future: {
     expiringOfflineAccessTokens: true,
   },

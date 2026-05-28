@@ -2,12 +2,11 @@
 
 client_id = "da4d6f3e97c8119a77976d74d35adbb4"
 name = "s-guide-pro"
-application_url = "https://example.com"
+application_url = "https://s-guide-pro.onrender.com"
 embedded = true
 
 [build]
 automatically_update_urls_on_dev = true
-include_config_on_deploy = true
 
 [webhooks]
 api_version = "2026-07"
@@ -50,3 +49,8 @@ required = true
 [metaobjects.app.example.fields.description]
 name = "Description"
 type = "multi_line_text_field"
+[billing.recurring]
+amount = 9.99
+currencyCode = "EUR"
+interval = "EVERY_30_DAYS"
+trialDays = 7
